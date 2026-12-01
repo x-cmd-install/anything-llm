@@ -38,22 +38,22 @@ Total: **275,197** lines of code across **1343** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 68,782 · **Forks**: 7,785 · **Open issues**: 4,307 · **Contributors**: 312
+- **Stars**: 68,826 · **Forks**: 7,798 · **Open issues**: 4,309 · **Contributors**: 312
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 2010 · **Open PRs**: 35 · **Closed issues**: 3970 · **Open issues**: 337 · **Commits**: 2769
+- **Releases**: 40 · **Merged PRs**: 2010 · **Open PRs**: 38 · **Closed issues**: 3970 · **Open issues**: 339 · **Commits**: 2769
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 144 | 25 | 163 | 41 | 115 |
-| last60d | 2026-10-01 | 4 | 280 | 28 | 325 | 59 | 261 |
-| 90d | 2026-09-01 | 5 | 400 | 29 | 448 | 78 | 410 |
-| last180d | 2026-06-03 | 11 | 557 | 35 | 652 | 116 | 669 |
-| 360d | 2025-12-05 | 19 | 838 | 35 | 1139 | 186 | 1010 |
-| last720d | 2024-12-10 | 31 | 1248 | 35 | 2234 | 282 | 1680 |
+| 30d | 2026-11-01 | 1 | 139 | 28 | 158 | 43 | 115 |
+| last60d | 2026-10-02 | 3 | 275 | 31 | 319 | 60 | 261 |
+| 90d | 2026-09-02 | 5 | 394 | 32 | 438 | 80 | 410 |
+| last180d | 2026-06-04 | 11 | 557 | 38 | 647 | 117 | 669 |
+| 360d | 2025-12-06 | 19 | 831 | 38 | 1136 | 188 | 1010 |
+| last720d | 2024-12-11 | 31 | 1243 | 38 | 2230 | 283 | 1680 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for anything-llm lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:43:47Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:58:52Z._
