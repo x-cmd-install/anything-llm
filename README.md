@@ -14,13 +14,13 @@ x install anything-llm
 
 ## Code insight
 
-Total: **295,046** lines of code across **1395** files in the top 5 languages.
+Total: **298,047** lines of code across **1405** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 217,578 | 22,647 | 15,386 | 852 |
-| Jsx | 65,192 | 2,306 | 3,824 | 499 |
-| Json | 7,910 | 0 | 0 | 23 |
+| JavaScript | 220,446 | 23,012 | 15,676 | 861 |
+| Jsx | 65,309 | 2,312 | 3,833 | 500 |
+| Json | 7,912 | 0 | 0 | 23 |
 | Css | 2,622 | 106 | 551 | 7 |
 | Yaml | 648 | 156 | 40 | 14 |
 
@@ -33,27 +33,27 @@ Total: **295,046** lines of code across **1395** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.21.0` (2026-12-11)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-15
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 69,219 · **Forks**: 7,858 · **Open issues**: 4,427 · **Contributors**: 324
+- **Stars**: 69,279 · **Forks**: 7,869 · **Open issues**: 4,441 · **Contributors**: 331
 
 ## Totals (cumulative)
 
-- **Releases**: 41 · **Merged PRs**: 2108 · **Open PRs**: 20 · **Closed issues**: 4119 · **Open issues**: 308 · **Commits**: 2871
+- **Releases**: 41 · **Merged PRs**: 2132 · **Open PRs**: 8 · **Closed issues**: 4153 · **Open issues**: 288 · **Commits**: 2893
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 2 | 152 | 13 | 186 | 34 | 116 |
-| last60d | 2026-10-15 | 3 | 313 | 14 | 366 | 51 | 306 |
-| 90d | 2026-09-15 | 6 | 462 | 15 | 525 | 68 | 466 |
-| last180d | 2026-06-17 | 10 | 618 | 20 | 724 | 96 | 722 |
-| 360d | 2025-12-19 | 19 | 898 | 20 | 1250 | 163 | 1090 |
-| last720d | 2024-12-24 | 32 | 1319 | 20 | 2332 | 252 | 1749 |
+| 30d | 2026-11-15 | 2 | 172 | 1 | 212 | 15 | 138 |
+| last60d | 2026-10-16 | 3 | 336 | 1 | 396 | 32 | 328 |
+| 90d | 2026-09-16 | 6 | 478 | 3 | 556 | 47 | 488 |
+| last180d | 2026-06-18 | 10 | 641 | 8 | 751 | 75 | 744 |
+| 360d | 2025-12-20 | 19 | 922 | 8 | 1283 | 143 | 1112 |
+| last720d | 2024-12-25 | 32 | 1343 | 8 | 2362 | 232 | 1771 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for anything-llm lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:30:36Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:09:29Z._
