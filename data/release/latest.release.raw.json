@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 685581895,
       "digest": "sha256:2f9b72936aa51cb4f59aad6a5bd0f3630365d3397fb3e0daeaab785bfbd99104",
-      "download_count": 157,
+      "download_count": 169,
       "created_at": "2026-12-11T00:41:34Z",
       "updated_at": "2026-12-11T00:41:51Z",
       "browser_download_url": "https://github.com/Mintplex-Labs/anything-llm/releases/download/v1.21.0/AnythingLLMDesktop-Arm64.AppImage"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 100,
       "digest": "sha256:7f12a84655077db25dad756fda0fc423280babea45465fefbf247c10fc1016b8",
-      "download_count": 74,
+      "download_count": 81,
       "created_at": "2026-12-11T00:41:51Z",
       "updated_at": "2026-12-11T00:41:51Z",
       "browser_download_url": "https://github.com/Mintplex-Labs/anything-llm/releases/download/v1.21.0/AnythingLLMDesktop-Arm64.AppImage.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 332230368,
       "digest": "sha256:4f4f85deda009da45e8289a59902840da29a4550726f80b88b6af869a3d7bdf4",
-      "download_count": 389,
+      "download_count": 419,
       "created_at": "2026-12-11T00:41:51Z",
       "updated_at": "2026-12-11T00:42:01Z",
       "browser_download_url": "https://github.com/Mintplex-Labs/anything-llm/releases/download/v1.21.0/AnythingLLMDesktop-Arm64.exe"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 548575684,
       "digest": "sha256:3a39688e6a0f94aba8a3192ba3ec945cf1cc84bd2adba9359feef3681c71cc7c",
-      "download_count": 602,
+      "download_count": 639,
       "created_at": "2026-12-11T00:42:01Z",
       "updated_at": "2026-12-11T00:42:16Z",
       "browser_download_url": "https://github.com/Mintplex-Labs/anything-llm/releases/download/v1.21.0/AnythingLLMDesktop-Silicon.dmg"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 959262899,
       "digest": "sha256:ef166570c0dff34c360629987df1d774a44606f6b1e33548bf2a084c858d8137",
-      "download_count": 967,
+      "download_count": 1111,
       "created_at": "2026-12-11T00:40:46Z",
       "updated_at": "2026-12-11T00:41:12Z",
       "browser_download_url": "https://github.com/Mintplex-Labs/anything-llm/releases/download/v1.21.0/AnythingLLMDesktop.AppImage"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 94,
       "digest": "sha256:6ee02344a5ba14991d68945dc8956319ed01fb9a2eef267363a43628fa126f7d",
-      "download_count": 209,
+      "download_count": 219,
       "created_at": "2026-12-11T00:41:12Z",
       "updated_at": "2026-12-11T00:41:13Z",
       "browser_download_url": "https://github.com/Mintplex-Labs/anything-llm/releases/download/v1.21.0/AnythingLLMDesktop.AppImage.sha256"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 502623087,
       "digest": "sha256:2e0c6c312caf4732fa8b46615bfbd49c5952da8fca2f0bde7ca1e063000586f2",
-      "download_count": 203,
+      "download_count": 227,
       "created_at": "2026-12-11T00:41:13Z",
       "updated_at": "2026-12-11T00:41:25Z",
       "browser_download_url": "https://github.com/Mintplex-Labs/anything-llm/releases/download/v1.21.0/AnythingLLMDesktop.dmg"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 303995208,
       "digest": "sha256:d03bf84b539cc852701ebd04cba1abf51c5b07bbced08e5b3ba298fbc38a6cdd",
-      "download_count": 4659,
+      "download_count": 5122,
       "created_at": "2026-12-11T00:41:25Z",
       "updated_at": "2026-12-11T00:41:34Z",
       "browser_download_url": "https://github.com/Mintplex-Labs/anything-llm/releases/download/v1.21.0/AnythingLLMDesktop.exe"
